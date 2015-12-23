@@ -2,7 +2,8 @@
 Because libxmljs uses XPath for searching documents, libxmljs-dom internally converts CSS selectors to XPath.
 
 ```javascript
-document.querySelector('body > a[href]:first-of-type'); // internally converted to .//body/a[@href][0]
+document.querySelector('body > a[href]:first-of-type');
+// internally converted to .//body/a[@href][0]
 ```
 
 ### XPath
