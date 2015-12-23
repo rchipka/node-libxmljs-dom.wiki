@@ -1,1 +1,12 @@
-last
+The `:last` selector is a shortcut for the CSS selector `:last-of-type`, which is a shortcut for the XPath filter `[last()]`.
+
+
+### Usage
+
+```javascript
+document.querySelector('a:last'); // get the first <a>
+
+document.querySelector('a:last-of-type'); // same result
+
+document.querySelector('a[last()]'); // same result
+```
