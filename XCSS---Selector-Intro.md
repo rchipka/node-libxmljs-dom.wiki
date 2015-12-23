@@ -22,3 +22,8 @@ Due to the relaxed nature of the CSS to XPath converter, libxmljs-dom also suppo
 document.querySelector('#pageContent > .description[count(following-sibling::footer) > 0]');
 ```
 
+## Additional features
+
+* Supports all CSS 3.0 and XPath 1.0 selectors, pseudo classes, and functions
+* Provides many additional CSS shortcuts and functions
+* Allows for unlimited chaining of CSS pseudo classes (`:nth-of-type`, `:has`, etc.) in any order
