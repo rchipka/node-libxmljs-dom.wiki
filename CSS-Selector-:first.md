@@ -1,1 +1,1 @@
-:first
+The `:first` selector is a shortcut for the CSS selector `:first-of-type`, which is a shortcut for the selector `[1]`.
