@@ -1,4 +1,4 @@
-The `:skip-first` (aka `:skip`) accepts a numeric argument representing the number of results to skip.
+The `:skip-first` (aka `:skip`) selector accepts a numeric argument representing the number of results to skip.
 
 ### Usage
 
