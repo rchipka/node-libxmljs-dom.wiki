@@ -25,4 +25,4 @@ var window = document.defaultView; // get the Window object
 window.alert("hello world")
 ```
 
-The `Document.defaultView` Window object is only initialized until it is accessed. This increases performance in cases where a Window object is not needed.
+Note: The `Document.defaultView` Window object is initialized upon the first time it is accessed. This increases performance in cases where a Window object is not needed.
