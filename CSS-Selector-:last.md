@@ -1,6 +1,6 @@
 The `:last` selector is a shortcut for the CSS selector `:last-of-type`, which is a shortcut for the XPath filter `[last()]`.
 
-If given a numeric argument, the selector will filter the last _n_  results
+If given a numeric argument, the selector will filter the last _n_  results.
 
 
 ### Usage
