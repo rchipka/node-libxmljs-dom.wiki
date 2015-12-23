@@ -6,7 +6,9 @@ If given a numeric argument, the selector will filter the last _n_  results
 ### Usage
 
 ```javascript
-document.querySelector('a:last'); // get the first <a>
+document.querySelector('a:last'); // get the last <a>
+
+document.querySelector('a:last(3)'); // get the last 3 <a>'s
 
 document.querySelector('a:last-of-type'); // same result
 
