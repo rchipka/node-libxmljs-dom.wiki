@@ -7,7 +7,7 @@ If given a numeric argument, the selector will filter the first _n_  results
 ```javascript
 document.querySelector('a:first'); // get the first <a>
 
-document.querySelector('a:first(3)'); // get the first 3 <a> elements
+document.querySelectorAll('a:first(3)'); // get the first 3 <a> elements
 
 document.querySelector('a:first-of-type'); // same result
 
