@@ -1,4 +1,4 @@
-`libxmljs-dom.Window` represents a browser [Window](https://developer.mozilla.org/en-US/docs/Web/API/Document)
+The libxmljs-dom `Window` object represents a browser [Window](https://developer.mozilla.org/en-US/docs/Web/API/Document)
 
 ## Creating a new window
 
