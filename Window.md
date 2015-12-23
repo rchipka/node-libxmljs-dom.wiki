@@ -6,14 +6,21 @@ Here we initiate a new Window object. This will automatically create a new Docum
 
 ```javascript
 var window = new dom.Window();
+
 window.alert("hello world");
+
+window.alert(window.document);
 ```
 
 
 ### Get a Document's window object
 
+To retrieve the Window object for an existing document, we use [Document.defaultView](https://developer.mozilla.org/en-US/docs/Web/API/Document/defaultView)
+
 ```javascript
-var document = new dom.Document();
-var window = document.defaultView;
+var document = new dom.Document(); // create a new document
+
+var window = document.defaultView; // get the Window object
+
 window.alert("hello world")
 ```
