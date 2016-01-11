@@ -31,7 +31,17 @@ Note: The `Document.defaultView` Window object is initialized only when it is ac
 
 As soon as a Window object has a Document (or as soon as a Document creates a Window via `Document.defaultView`), the Window object will find any `<scripts>` and automatically run them (including remote scripts).
 
-External scripts are requested and ran asynchronously, but only one script will run at a time.
+Scripts are run using the built-in NodeJS [vm](https://nodejs.org/api/vm.html). The code is compiled and run in a sandboxed context where Window is the global object, just like a browser.
+
+Remote scripts are requested and ran asynchronously, but only one script will run at a time. This means that you have to wait until the resource is done loading before you can use it. For example, if a page has a remote jQuery script, you can't access `Window.$` until the script has been loaded and executed.
+
+#### Window `done` event
+
+The `done` event is fired every time the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all pending requests and setTimeouts are finished.
+
+```javascript
+
+```
 
 ### Run a script
 
