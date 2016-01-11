@@ -26,3 +26,13 @@ window.alert("hello world")
 ```
 
 Note: The `Document.defaultView` Window object is initialized only when it is accessed. This increases performance in cases where a Window object is not needed.
+
+### Scripts
+
+As soon as a Window object has a Document (or as soon as a Document creates a Window via `Document.defaultView`), the Window object will find any `<scripts>` and automatically run them (including remote scripts).
+
+External scripts are requested and ran asynchronously, but only one script will run at a time.
+
+### Run a script
+
+To run a script in the context of the Window object you can use `Window.eval()`. 
