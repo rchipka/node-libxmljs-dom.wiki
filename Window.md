@@ -60,5 +60,5 @@ To run a script in the context of the Window object you can use `Window.eval()`.
 
 ```javascript
 var window = document.defaultView;
-window.exec('')
+window.exec('document.body.innerHTML = "..."')
 ```
