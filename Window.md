@@ -59,6 +59,5 @@ Note: The `done` event callback is automatically cleared after it is triggered, 
 To run a script in the context of the Window object you can use `Window.eval()`. 
 
 ```javascript
-var window = document.defaultView;
-window.exec('document.body.innerHTML = "..."')
+window.exec('alert(document.title)')
 ```
