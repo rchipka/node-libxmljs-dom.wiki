@@ -29,7 +29,7 @@ Note: The `Document.defaultView` Window object is initialized only when it is ac
 
 ### Scripts
 
-As soon as a Window object has a Document (or as soon as a Document creates a Window via `Document.defaultView`), the Window object will find any `<scripts>` and automatically run them (including remote scripts).
+As soon as a Window object has a non-empty Document (or as soon as a Document creates a Window via `Document.defaultView`), the Window object will find any `<scripts>` and automatically run them (including remote scripts).
 
 Scripts are run using the built-in NodeJS [vm](https://nodejs.org/api/vm.html). The code is compiled and run in a sandboxed context where Window is the global object, just like a browser.
 
