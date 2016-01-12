@@ -5,7 +5,7 @@ The libxmljs-dom `Window` object represents a browser [Window](https://developer
 Here we initiate a new Window object. This will automatically create a new [Document](https://developer.mozilla.org/en-US/docs/Web/API/Document) in `Window.document`, but we can replace that if we want to.
 
 ```javascript
-var window = new dom.Window();
+var window = new libxmljs.Window();
 
 window.alert("hello world");
 
@@ -18,7 +18,7 @@ window.alert(window.document);
 To retrieve the Window object for an existing document, we use [Document.defaultView](https://developer.mozilla.org/en-US/docs/Web/API/Document/defaultView)
 
 ```javascript
-var document = new dom.Document(); // create a new document
+var document = new libxmljs.Document(); // create a new document
 
 var window = document.defaultView; // get the Window object
 
