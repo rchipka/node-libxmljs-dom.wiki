@@ -35,7 +35,7 @@ Scripts are run using the built-in NodeJS [vm](https://nodejs.org/api/vm.html). 
 
 Remote scripts are requested and ran asynchronously, but only one script will run at a time. This means that you have to wait until the resource is done loading before you can use it. For example, if a page has a remote jQuery script, you can't access `Window.$` until the script has been loaded and executed.
 
-#### Window `done` event
+#### Script `done` event
 
 The `done` event is fired when the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all pending requests and setTimeouts are finished.
 
