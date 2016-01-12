@@ -37,11 +37,21 @@ Remote scripts are requested and ran asynchronously, but only one script will ru
 
 #### Window `done` event
 
-The `done` event is fired every time the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all pending requests and setTimeouts are finished.
+The `done` event is fired when the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all pending requests and setTimeouts are finished.
 
 ```javascript
+var html = '<html><head><script src="/jquery.js" /></head><body></body></html>';
 
+var document = libxmljs.parseHtml(html);
+
+var window = document.defaultView; // starts loading scripts
+
+window.addEventListener('done', function() {
+// called when all scripts have finished loading
+})
 ```
+
+Note: The `done` event callback is automatically cleared after it is triggered, but you can register it again using `Window.addEventListener()`.
 
 ### Run a script
 
