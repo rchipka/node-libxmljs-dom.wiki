@@ -37,7 +37,7 @@ Remote scripts are requested and ran asynchronously, but only one script will ru
 
 #### Script `done` event
 
-The `done` event is fired when the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all pending requests and setTimeouts are finished.
+The `done` event is fired when the Window's stack count goes down to 0. This happens after all scripts have run, events have been fired, and all HTTP requests and setTimeouts are finished.
 
 ```javascript
 var html = '<html><head><script src="/jquery.js" /></head><body></body></html>';
