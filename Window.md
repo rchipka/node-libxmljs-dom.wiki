@@ -47,7 +47,8 @@ var document = libxmljs.parseHtml(html);
 var window = document.defaultView; // starts loading scripts
 
 window.addEventListener('done', function() {
-// called when all scripts have finished loading
+    // called when all scripts have finished loading
+    $('div.content').html(...)
 })
 ```
 
@@ -56,3 +57,8 @@ Note: The `done` event callback is automatically cleared after it is triggered, 
 ### Run a script
 
 To run a script in the context of the Window object you can use `Window.eval()`. 
+
+```javascript
+var window = document.defaultView;
+window.exec('')
+```
